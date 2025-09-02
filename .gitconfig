@@ -41,6 +41,7 @@
     rebase = true
 [push]
     autoSetupRemote = true
+    useForceIfIncludes  = true
 [rebase]
     updateRefs = true
 [rerere]
@@ -48,6 +49,9 @@
     enabled = true
 [tag]
     sort = version:refname
+; [user]
+;     email = tim.redband@dunnhumby.com
+;     name = Tim Redband
 [user]
     email = timredband@gmail.com
     name = timredband
