@@ -93,13 +93,15 @@ alias fdh='fd --hidden'
 alias vf='fd --format {}:1:1:{/}'
 alias lg='lazygit'
 alias worktree='_worktree'
+alias pn='pnpm'
 
+# rg --vimgrep environment -i -g '*.yaml' | nvim -q - for sending grep results to quickfix. Can then substitute with :cdo s/... or :cfdo %/s..../c
 # rg ENV -l  | xargs sed -i 's/ENV/something/' for find and replace
 # rg -p foo | less -R for paging rg results
 # rg --hidden --glob '!.git' --glob '!.vs' --glob '!vendor' 2.7.3 for including hidden files with ignored globs
 # rg --hidden --glob '!.git' --glob '!.vs' --glob '!vendor' --glob '!.bin' --glob '!node_modules' 2.7.3 for including hidden files with ignored globs
 
-PROMPT_DIRTRIM=1
+PROMPT_DIRTRIM=3
 
 eval "$(fzf --bash)"
 export EDITOR=nvim
