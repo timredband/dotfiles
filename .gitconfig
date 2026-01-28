@@ -3,6 +3,8 @@
     ld = log -p --
     p = pull
     s = status
+[blame]
+    ignoreRevsFile = .git-blame-ignore-revs
 [branch]
     sort = -committerdate
 [column]
