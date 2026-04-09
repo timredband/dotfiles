@@ -1,10 +1,10 @@
 [alias]
-    l = log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit --decorate --date=short --color --decorate
+    l = log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit --decorate --date=long --color --decorate
     ld = log -p --
     p = pull
     s = status
-[blame]
-    ignoreRevsFile = .git-blame-ignore-revs
+; [blame]
+;     ignoreRevsFile = .git-blame-ignore-revs
 [branch]
     sort = -committerdate
 [column]
