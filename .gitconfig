@@ -1,6 +1,7 @@
 [alias]
     l = log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit --decorate --date=short --color --decorate
     ld = log -p --date=iso --
+    lo = log --graph --pretty=format:'%Cred%H%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit --decorate --date=short --color --decorate
     p = pull
     s = status
 ; [blame]
@@ -30,6 +31,8 @@
     all = true
     prune = true
     pruneTags = true
+[init]
+    defaultBranch = main
 [interactive]
     diffFilter = delta --color-only
 [merge]
@@ -52,5 +55,10 @@
 [tag]
     sort = version:refname
 [user]
-    email = timredband@gmail.com
-    name = timredband
+    email = tim.redband@dunnhumby.com
+    name = Tim Redband
+; [user]
+;     email = timredband@gmail.com
+;     name = timredband
+[http]
+	sslCAInfo = /home/tim/certs/cloudflare.crt
