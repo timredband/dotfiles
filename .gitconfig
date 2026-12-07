@@ -37,11 +37,12 @@
     diffFilter = delta --color-only
 [merge]
     conflictstyle = zdiff3
-    tool = nvim
+    tool = nvimdiff
 [mergetool]
     prompt = false
-[mergetool "nvim"]
-    cmd = "nvim -d \"$LOCAL\" \"$MERGED\" \"$REMOTE\""
+[mergetool "nvimdiff"]
+    layout = "LOCAL,BASE,REMOTE / MERGED"
+    ; cmd = "nvim -d \"$LOCAL\" \"$MERGED\" \"$REMOTE\""
 [pull]
     rebase = true
 [push]
