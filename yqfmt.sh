@@ -1,3 +1,3 @@
 #!/usr/bin/env bash
 
-yq -P 'sort_keys(..) | (.. | select(type == "!!seq")) |= sort' "${1:--}"
+yq 'sort_keys(..) | (.. | select(type == "!!seq")) |= sort | (.. | select(kind == "map" or kind == "seq")) style = ""' "${1:--}"
