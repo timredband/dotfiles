@@ -42,7 +42,6 @@
     prompt = false
 [mergetool "nvimdiff"]
     layout = "LOCAL,BASE,REMOTE / MERGED"
-    ; cmd = "nvim -d \"$LOCAL\" \"$MERGED\" \"$REMOTE\""
 [pull]
     rebase = true
 [push]
